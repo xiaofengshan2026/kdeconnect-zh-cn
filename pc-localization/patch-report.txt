@@ -1,0 +1,27 @@
+OK kdeconnect_clipboard: Clipboard synchronization -> 剪贴板同步
+OK kdeconnect_connectivity_report: Connectivity monitor -> 网络信号监视
+OK kdeconnect_contacts: Sync Contacts -> 联系人
+OK kdeconnect_findmyphone: Find other devices -> 查找其他设备
+OK kdeconnect_findthisdevice: Find this device -> 查找此设备
+OK kdeconnect_lockdevice: Lock Device -> 锁屏
+OK kdeconnect_mousepad: Receive remote input -> 接收远程输入
+OK kdeconnect_mpriscontrol: Multimedia control receiver -> 接收多媒体控制
+OK kdeconnect_mprisremote: Send multimedia control commands -> 发送多媒体控制命令
+OK kdeconnect_notifications: Receive notifications -> 接收通知
+OK kdeconnect_pausemusic: Pause media during calls -> 来电时暂停媒体
+OK kdeconnect_ping: Ping -> Ping
+OK kdeconnect_presenter: Presenter -> 演示器
+OK kdeconnect_remotecommands: Send commands to execute -> 发送远程命令
+OK kdeconnect_remotecontrol: Send remote mouse input -> 远程鼠标输入
+OK kdeconnect_remotekeyboard: Send remote keyboard input -> 发送远程键盘输入
+OK kdeconnect_remotesystemvolume: Remote volume control -> 远程音量控制
+OK kdeconnect_runcommand: Execute remote commands -> 执行远程命令
+OK kdeconnect_screensaver_inhibit: Inhibit screensaver -> 禁止屏保
+OK kdeconnect_sendnotifications: Send notifications -> 发送通知
+OK kdeconnect_sftp: Remote filesystem browser -> 远程文件浏览
+OK kdeconnect_share: Share and receive -> 共享与接收
+OK kdeconnect_sms: SMS integration -> 短信集成
+OK kdeconnect_systemvolume: Receive volume controls -> 接收音量控制
+OK kdeconnect_telephony: Telephony integration -> 通话集成
+OK kdeconnect_virtualmonitor: Virtual Monitor -> 虚拟显示器
+

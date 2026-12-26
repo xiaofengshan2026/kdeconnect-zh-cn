@@ -1,0 +1,182 @@
+{
+  "kdeconnect_clipboard": {
+    "enName": "Clipboard synchronization",
+    "name": "剪贴板同步",
+    "enDescription": "Share the clipboard between devices",
+    "description": "在设备间共享剪贴板"
+  },
+  "kdeconnect_connectivity_report": {
+    "enName": "Connectivity monitor",
+    "name": "网络信号监视",
+    "enDescription": "Show your phone's network signal strength",
+    "description": "显示手机的网络信号强度"
+  },
+  "kdeconnect_contacts": {
+    "enName": "Sync Contacts",
+    "name": "联系人",
+    "enDescription": "Synchronize contacts from the connected device",
+    "description": "同步已连接设备的联系人"
+  },
+  "kdeconnect_findthisdevice": {
+    "enName": "Find this device",
+    "name": "查找此设备",
+    "enDescription": "Find this device by making it play an alarm sound",
+    "description": "让此设备响铃，以便找到它"
+  },
+  "kdeconnect_findmyphone": {
+    "enName": "Find other devices",
+    "name": "查找其他设备",
+    "enDescription": "Find your lost phone by making it play an alarm sound",
+    "description": "让手机播放铃声，以便找到它"
+  },
+  "kdeconnect_lockdevice": {
+    "enName": "Lock Device",
+    "name": "锁屏",
+    "enDescription": "Remotely lock and unlock your screen",
+    "description": "远程锁定或解锁屏幕"
+  },
+  "kdeconnect_mousepad": {
+    "enName": "Receive remote input",
+    "name": "接收远程输入",
+    "enDescription": "Use your phone as a touchpad and keyboard",
+    "description": "将手机用作触摸板和键盘"
+  },
+  "kdeconnect_mpriscontrol": {
+    "enName": "Multimedia control receiver",
+    "name": "接收多媒体控制",
+    "enDescription": "Remote control your music and videos",
+    "description": "远程控制音乐和视频"
+  },
+  "kdeconnect_mprisremote": {
+    "enName": "Send multimedia control commands",
+    "name": "发送多媒体控制命令",
+    "enDescription": "Control multimedia players from this device",
+    "description": "从此设备控制媒体播放器"
+  },
+  "kdeconnect_notifications": {
+    "enName": "Receive notifications",
+    "name": "接收通知",
+    "enDescription": "Show device's notifications on this computer and keep them in sync",
+    "description": "在电脑上显示手机通知并保持同步"
+  },
+  "kdeconnect_pausemusic": {
+    "enName": "Pause media during calls",
+    "name": "来电时暂停媒体",
+    "enDescription": "Pause music/videos during a phone call",
+    "description": "接听电话时暂停音乐或视频"
+  },
+  "kdeconnect_ping": {
+    "enName": "Ping",
+    "name": "Ping",
+    "enDescription": "Send and receive pings",
+    "description": "发送和接收 Ping"
+  },
+  "kdeconnect_presenter": {
+    "enName": "Presenter",
+    "name": "演示器",
+    "enDescription": "Use your mobile device as a presentation pointer",
+    "description": "将手机用作演示遥控器"
+  },
+  "kdeconnect_remotecommands": {
+    "enName": "Send commands to execute",
+    "name": "发送远程命令",
+    "enDescription": "Trigger commands predefined on the remote device",
+    "description": "触发远程设备上的预设命令"
+  },
+  "kdeconnect_remotecontrol": {
+    "enName": "Send remote mouse input",
+    "name": "远程鼠标输入",
+    "enDescription": "Use your mouse to send input to another device",
+    "description": "用鼠标向另一台设备发送输入"
+  },
+  "kdeconnect_remotekeyboard": {
+    "enName": "Send remote keyboard input",
+    "name": "发送远程键盘输入",
+    "enDescription": "Use your keyboard to send input to another device",
+    "description": "用键盘向另一台设备发送输入"
+  },
+  "kdeconnect_remotesystemvolume": {
+    "enName": "Remote volume control",
+    "name": "远程音量控制",
+    "enDescription": "Control the volume of the connected device",
+    "description": "控制已连接设备的音量"
+  },
+  "kdeconnect_runcommand": {
+    "enName": "Execute remote commands",
+    "name": "执行远程命令",
+    "enDescription": "Execute predefined commands remotely",
+    "description": "远程执行预设命令"
+  },
+  "kdeconnect_screensaver_inhibit": {
+    "enName": "Inhibit screensaver",
+    "name": "禁止屏保",
+    "enDescription": "Inhibit the screensaver when the device is connected",
+    "description": "设备连接时禁止屏保"
+  },
+  "kdeconnect_sendnotifications": {
+    "enName": "Send notifications",
+    "name": "发送通知",
+    "enDescription": "Broadcast this computer's notifications, so they can be shown on other devices.",
+    "description": "共享此电脑的通知，使其可在其他设备上显示"
+  },
+  "kdeconnect_sftp": {
+    "enName": "Remote filesystem browser",
+    "name": "远程文件浏览",
+    "enDescription": "Browse the remote device filesystem using SFTP",
+    "description": "使用 SFTP 浏览远程设备的文件"
+  },
+  "kdeconnect_share": {
+    "enName": "Share and receive",
+    "name": "共享与接收",
+    "enDescription": "Receive and send files, URLs, or plain text",
+    "description": "接收和发送文件、链接或文本"
+  },
+  "kdeconnect_shareinputdevices": {
+    "enName": "Share input devices",
+    "name": "共享输入设备",
+    "enDescription": "Share mouse and keyboard with the remote device",
+    "description": "与远程设备共享鼠标和键盘"
+  },
+  "kdeconnect_sms": {
+    "enName": "SMS integration",
+    "name": "短信集成",
+    "enDescription": "Send and receive SMS",
+    "description": "收发短信"
+  },
+  "kdeconnect_systemvolume": {
+    "enName": "Receive volume controls",
+    "name": "接收音量控制",
+    "enDescription": "Enable volume to be controlled from the connected device",
+    "description": "允许已连接设备控制本机音量"
+  },
+  "kdeconnect_telephony": {
+    "enName": "Telephony integration",
+    "name": "通话集成",
+    "enDescription": "Show notifications for incoming calls",
+    "description": "显示来电通知"
+  },
+  "kdeconnect_virtualmonitor": {
+    "enName": "Virtual Monitor",
+    "name": "虚拟显示器",
+    "enDescription": "Use your devices as virtual monitors",
+    "description": "将设备用作虚拟显示器"
+  },
+  "kdeconnect_battery": {
+    "enName": "Battery monitor",
+    "name": "电池监视器",
+    "enDescription": "Share the battery status between devices",
+    "description": "在设备之间共享电池状态"
+  },
+  "kdeconnect_digitizer": {
+    "enName": "Drawing tablet",
+    "name": "数位板",
+    "enDescription": "Use your device as a pressure sensitive drawing tablet",
+    "description": "将设备用作压感数位板"
+  },
+  "kdeconnect_mmtelephony": {
+    "enName": "ModemManager Telephony integration",
+    "name": "ModemManager 通话集成",
+    "enDescription": "Show notifications for incoming calls",
+    "description": "显示来电通知"
+  }
+}

@@ -1,0 +1,125 @@
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.1
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\NewUser\Downloads\Documents\tools\InnoSetup\ISPPBuiltins.iss
+Parsing [Setup] section, line 5
+Parsing [Setup] section, line 6
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Reading file (InfoBeforeFile)
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 31
+   Reading file: C:\Users\NewUser\Downloads\Documents\tools\InnoSetup\Languages\ChineseSimplified.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 31
+   Reading file: C:\Users\NewUser\Downloads\Documents\tools\InnoSetup\Languages\ChineseSimplified.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Files] section, line 33
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\downloads\pc-install\kdeconnect-26.04.2-official.exe
+Parsing [Files] section, line 34
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\data\locale\zh_CN\LC_MESSAGES\kdeconnect-plugins.mo
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_clipboard.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_connectivity_report.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_contacts.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_findmyphone.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_findthisdevice.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_lockdevice.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_mousepad.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_mpriscontrol.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_mprisremote.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_notifications.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_pausemusic.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_ping.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_presenter.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotecommands.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotecontrol.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotekeyboard.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotesystemvolume.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_runcommand.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_screensaver_inhibit.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_sendnotifications.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_sftp.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_share.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_sms.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_systemvolume.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_telephony.dll
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_virtualmonitor.dll
+Parsing [Files] section, line 35
+   Reading version info: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\installer\install-localize.ps1
+Compiling [Code] section
+Deleting KDEConnect-26.04.2-zh-CN-Setup.exe from output directory
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Storing: \\?\C:\Users\NewUser\Downloads\Documents\downloads\pc-install\kdeconnect-26.04.2-official.exe
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\data\locale\zh_CN\LC_MESSAGES\kdeconnect-plugins.mo
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_clipboard.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_connectivity_report.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_contacts.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_findmyphone.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_findthisdevice.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_lockdevice.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_mousepad.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_mpriscontrol.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_mprisremote.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_notifications.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_pausemusic.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_ping.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_presenter.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotecommands.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotecontrol.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotekeyboard.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_remotesystemvolume.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_runcommand.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_screensaver_inhibit.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_sendnotifications.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_sftp.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_share.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_sms.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_systemvolume.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_telephony.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\payload\bin\kdeconnect\kdeconnect_virtualmonitor.dll
+   Compressing: \\?\C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\installer\install-localize.ps1
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+
+
+Successful compile (7.140 sec). Resulting Setup program filename is:
+C:\Users\NewUser\Downloads\Documents\deliverables\pc-localization\installer\output\KDEConnect-26.04.2-zh-CN-Setup.exe

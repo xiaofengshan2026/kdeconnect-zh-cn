@@ -1,0 +1,22 @@
+diff --git a/plugins/findthisdevice/kdeconnect_findthisdevice_config.qml b/plugins/findthisdevice/kdeconnect_findthisdevice_config.qml
+index 2ac3a87..c9cc2f6 100644
+--- a/plugins/findthisdevice/kdeconnect_findthisdevice_config.qml
++++ b/plugins/findthisdevice/kdeconnect_findthisdevice_config.qml
+@@ -20,7 +20,7 @@ Kirigami.ScrollablePage {
+ 
+     actions: Kirigami.Action {
+         icon.name: "dialog-ok"
+-        text: i18n("Apply")
++        text: i18nd("kdeconnect-plugins", "Apply")
+         onTriggered: config.set("ringtone", path.text)
+     }
+ 
+@@ -44,7 +44,7 @@ Kirigami.ScrollablePage {
+         }
+ 
+         RowLayout {
+-            Kirigami.FormData.label: i18n("Sound to play:")
++            Kirigami.FormData.label: i18nd("kdeconnect-plugins", "Sound to play:")
+ 
+             QQC2.TextField {
+                 id: path

@@ -1,0 +1,14 @@
+﻿2026-12-20 23:28:59 === start ===
+2026-12-20 23:28:59 ERROR 需要管理员权限
+2026-12-20 23:29:33 === start ===
+2026-12-20 23:29:33 meshWasRunning=
+2026-12-20 23:29:34 installing official base 26.04.2 silently
+2026-12-20 23:30:03 official exit=0
+2026-12-20 23:30:05 ERROR 找不到已安装的 KDE Connect：C:\Program Files (x86)\KDE Connect
+2026-12-20 23:31:07 === start ===
+2026-12-20 23:31:08 meshWasRunning=False meshPath=
+2026-12-20 23:31:09 installing official base 26.04.2 silently
+2026-12-20 23:31:34 official exit=0
+2026-12-20 23:31:37 payload applied and verified
+2026-12-20 23:31:37 started kdeconnect-indicator
+2026-12-20 23:31:37 SUCCESS
