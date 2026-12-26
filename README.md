@@ -8,7 +8,7 @@ KDE Connect for Windows 26.04.2（x64）的**非官方简体中文汉化**：把
 
 ## 下载
 
-- **KDEConnect-26.04.2-zh-CN-Setup.exe** — 在 [Releases](../../releases/latest) 页下载（v1.0.0）
+- **KDEConnect-26.04.2-zh-CN-Setup.exe** — 在 [Releases](https://github.com/xiaofengshan2026/kdeconnect-zh-cn/releases/latest) 页下载（v1.0.0）
 - SHA-256：`18988661f109e89f41c6f3638236459656ad9da4f1fe0e8f2ab6f4729448021c`
 
 ## 安装
